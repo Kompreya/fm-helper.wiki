@@ -13,13 +13,13 @@ Thankfully, Fancy Menu can also utilize nested json placeholders, and thus we ta
 
 Create a new GUI with Fancy Menu (refer to Fancy Menu's docs on how to do this), then create a new text element.
 Edit the newly created text element's content and add the following as a json placeholder (advanced > JSON parser):
-<{"placeholder":"json","values":{"source":"{"placeholder":"json","values":{"source":"config/fmhelper/statshelper.json","json_path":"$.path"}}","json_path":"$['stat.examplestat']"}}>
+`{"placeholder":"json","values":{"source":"{"placeholder":"json","values":{"source":"config/fmhelper/statshelper.json","json_path":"$.path"}}","json_path":"$['stat.examplestat']"}}`
 
 Then, navigate to your world's stats folder and open the stats .json file with a text editor. Note that if you need a particular stat, you will need to first perform the action ingame that will log that stat to the file if you otherwise don't already know it. An example would be killing a zombie, or mining a dirt block.
 
-Copy the stat's key, such as <stat.mineBlock.minecraft.dirt> and replace <stat.example> in the above placeholder code. If you used my example, it will look something like this:
+Copy the stat's key, such as `stat.mineBlock.minecraft.dirt` and replace `stat.example` in the above placeholder code. If you used my example, it will look something like this:
 
-<{"placeholder":"json","values":{"source":"{"placeholder":"json","values":{"source":"config/fmhelper/statshelper.json","json_path":"$.path"}}","json_path":"$['stat.mineBlock.minecraft.dirt']"}}>
+`{"placeholder":"json","values":{"source":"{"placeholder":"json","values":{"source":"config/fmhelper/statshelper.json","json_path":"$.path"}}","json_path":"$['stat.mineBlock.minecraft.dirt']"}}`
 
 Save the text element changes, save the menu changes, and refresh Fancy Menu. Your stat should appear as a numerical value.
 
