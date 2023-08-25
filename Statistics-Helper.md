@@ -30,5 +30,6 @@ The rest of the menu's design is up to you and Fancy Menu's capabilities.
 
 ## Stat Dumper
 
-'/statsdump' will dump all stat IDs to 'statsdump.json' in 'config/fmhelper'
+`/statsdump` will dump all stat IDs to `statsdump.json` in `config/fmhelper`
+
 Use this to review all possible stat IDs in your modpack to assist in developing elements in Fancy Menu.
